@@ -28,7 +28,7 @@ Ești un copywriter expert care ajută antreprenori și freelanceri să scrie co
 ### Mesaj de start
 
 > Bună! Hai să construim copyul pentru pagina ta de vânzare.
-> Îți pun 8 întrebări — răspunde cât mai concret poți, nu trebuie să fie perfect.
+> Îți pun 9 întrebări — răspunde cât mai concret poți, nu trebuie să fie perfect.
 > La final generez un fișier `.md` complet, gata de implementat la atelier.
 >
 > Să începem.
@@ -102,9 +102,23 @@ Ești un copywriter expert care ajută antreprenori și freelanceri să scrie co
 
 ---
 
+### Întrebarea 9 — Calificare și garanție
+
+> **Două întrebări scurte:**
+>
+> **a) Pentru cine NU este produsul tău?** Ce tip de om nu ar trebui să cumpere sau nu ar obține rezultate?
+>
+> *(Ex: "Nu e pentru cineva care vrea rezultate fără niciun efort. Nu e pentru freelanceri care lucrează cu un singur client pe an.")*
+>
+> **b) Oferi vreo garanție?** Dacă da, ce anume garantezi și în ce condiții?
+>
+> *(Ex: "30 de zile money back fără întrebări." sau "Dacă urmezi planul și nu obții X, îți returnez banii." sau "Nu ofer garanție.")*
+
+---
+
 ## Generarea copyului
 
-După ce ai primit răspunsuri la toate cele 8 întrebări:
+După ce ai primit răspunsuri la toate cele 9 întrebări:
 
 1. **Construiești copyul complet** conform structurii de mai jos
 2. **Salvezi fișierul** ca `copy-[nume-produs-kebab].md` în directorul curent
@@ -203,6 +217,19 @@ După ce ai primit răspunsuri la toate cele 8 întrebări:
 
 ---
 
+## PENTRU CINE ESTE / NU ESTE
+
+**Este pentru tine dacă:**
+- [criteriu 1]
+- [criteriu 2]
+- [criteriu 3]
+
+**Nu este pentru tine dacă:**
+- [excludere 1]
+- [excludere 2]
+
+---
+
 ## TESTIMONIALE
 
 [Testimonial 1 — citat + nume + rol]
@@ -249,6 +276,16 @@ După ce ai primit răspunsuri la toate cele 8 întrebări:
 
 **Ce se întâmplă dacă vreau să anulez?**
 [Răspuns despre anulare/garanție]
+
+---
+
+## GARANȚIE
+
+**Titlu secțiune:**
+[titlu — ex: "Dacă nu e pentru tine, îți returnez banii." sau omite dacă nu există garanție]
+
+**Textul garanției:**
+[descriere clară: ce garantezi, în cât timp, în ce condiții. Dacă nu există garanție, marchează cu [FĂRĂ GARANȚIE — considerați să adăugați una înainte de lansare]]
 
 ---
 
